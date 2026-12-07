@@ -35,9 +35,15 @@ For an AI coding/design assistant, provide `skills/angorastudio-community/SKILL.
 
 369 is a creative framework, not numerology or scientifically proven aesthetic superiority. Technical tests do not establish taste, user preference or accessibility compliance. The catalog is a starting point, not a mandatory style.
 
+## Scientific foundations
+
+ANGORA 369 draws on research in perception and Gestalt, neuroaesthetics, cognition, color science, typography, morphogenesis, visual narrative, brand identity, human–computer interaction and independent design evaluation. It translates these findings into contextual design hypotheses rather than fixed templates or a universal aesthetic formula.
+
+Read [Scientific foundations](SCIENTIFIC_FOUNDATIONS.md) for the selected academic and technical references, practical design implications and limitations. Sanzo Wada's color combinations are treated as artistic inspiration, not empirical proof. The Community edition is evidence-informed; the framework itself has not been independently scientifically validated.
+
 ## Verification
 
-Nine catalog unit tests and 26 offline Chromium checks passed locally. See [`tests/browser-results.json`](tests/browser-results.json) for the browser test scope. The optional `tests/browser_check.py` needs Playwright and Chromium already installed. GitHub Actions has not run; full accessibility, cross-browser, host-specific skill integration and real design quality have not been validated.
+Nine catalog unit tests and 26 offline Chromium checks passed locally. See [`tests/browser-results.json`](tests/browser-results.json) for the browser test scope. The optional `tests/browser_check.py` needs Playwright and Chromium already installed. The initial GitHub Actions catalog test run completed successfully; full accessibility, cross-browser, host-specific skill integration and real design quality have not been validated.
 
 ## Contribute
 
