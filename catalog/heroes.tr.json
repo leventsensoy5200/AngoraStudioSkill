@@ -1,0 +1,961 @@
+{
+  "schema_version": 1,
+  "language": "tr",
+  "status": "design suggestions; not executable implementations",
+  "entries": [
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "Güzellik merkezi",
+      "hero": "Editorial + Cinematic",
+      "interaction": "Yumuşak reveal"
+    },
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "Erkek berberi",
+      "hero": "Brutalist + Typography",
+      "interaction": "Kinetic Typography"
+    },
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "Kadın kuaförü",
+      "hero": "Asymmetric + Fashion",
+      "interaction": "Image Reveal"
+    },
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "SPA merkezi",
+      "hero": "Immersive + Minimal",
+      "interaction": "Slow Parallax"
+    },
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "Estetik kliniği",
+      "hero": "Split + Minimal",
+      "interaction": "Before & After"
+    },
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "Kozmetik markası",
+      "hero": "Product Showcase",
+      "interaction": "3D Product Rotation"
+    },
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "Parfüm markası",
+      "hero": "Cinematic + Spatial",
+      "interaction": "Particle Motion"
+    },
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "Tırnak stüdyosu",
+      "hero": "Collage + Editorial",
+      "interaction": "Image Mask"
+    },
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "Dövme stüdyosu",
+      "hero": "Dark Editorial",
+      "interaction": "Cursor Reveal"
+    },
+    {
+      "category": "Güzellik ve kişisel bakım",
+      "sector": "Cilt bakım merkezi",
+      "hero": "Organic + Minimal",
+      "interaction": "Fluid Morphing"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Diş kliniği",
+      "hero": "Minimal + Editorial",
+      "interaction": "Before & After"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Diş laboratuvarı",
+      "hero": "Macro Photography",
+      "interaction": "3D Model"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Hastane",
+      "hero": "Human-Centered Split",
+      "interaction": "Soft Reveal"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Medikal ürünler",
+      "hero": "Product Showcase",
+      "interaction": "Exploded View"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Veteriner kliniği",
+      "hero": "Organic + Photography",
+      "interaction": "Soft Parallax"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Psikolog",
+      "hero": "Minimal + Human-Centered",
+      "interaction": "Slow Fade"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Fizik tedavi",
+      "hero": "Motion-Centered",
+      "interaction": "Scroll Storytelling"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Diyetisyen",
+      "hero": "Editorial + Organic",
+      "interaction": "Image Reveal"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Optik mağazası",
+      "hero": "Product + Editorial",
+      "interaction": "Interactive Showcase"
+    },
+    {
+      "category": "Sağlık ve medikal",
+      "sector": "Sağlık teknolojileri",
+      "hero": "Bento + Interactive",
+      "interaction": "Data Visualization"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Restoran",
+      "hero": "Fullscreen Cinematic",
+      "interaction": "Video Reveal"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Fine dining",
+      "hero": "Luxury Editorial",
+      "interaction": "Slow Cinematic"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Kahve dükkânı",
+      "hero": "Vintage + Photography",
+      "interaction": "Steam Animation"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Pastane",
+      "hero": "Collage + Product",
+      "interaction": "Floating Elements"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Burger restoranı",
+      "hero": "Brutalist + Product",
+      "interaction": "Exploded Layers"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Pizzacı",
+      "hero": "Bold Typography",
+      "interaction": "Rotating Product"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Çikolata markası",
+      "hero": "Macro + Luxury",
+      "interaction": "Fluid Motion"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Fırın",
+      "hero": "Warm Editorial",
+      "interaction": "Image Reveal"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Organik gıda",
+      "hero": "Organic + Collage",
+      "interaction": "Natural Motion"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Catering",
+      "hero": "Split + Gallery",
+      "interaction": "Horizontal Scroll"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Dondurmacı",
+      "hero": "Playful + Product",
+      "interaction": "Morphing"
+    },
+    {
+      "category": "Yeme, içme ve gastronomi",
+      "sector": "Şef portfolyosu",
+      "hero": "Portrait + Editorial",
+      "interaction": "Scroll Narrative"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "Mimarlık ofisi",
+      "hero": "Spatial + Fullscreen",
+      "interaction": "Architectural Parallax"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "İç mimarlık",
+      "hero": "Editorial + Gallery",
+      "interaction": "Mask Reveal"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "Gayrimenkul",
+      "hero": "Cinematic + Showcase",
+      "interaction": "Virtual Tour"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "İnşaat firması",
+      "hero": "Industrial + Typography",
+      "interaction": "Structural Reveal"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "Mobilya markası",
+      "hero": "Minimal + Product",
+      "interaction": "3D Rotation"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "Peyzaj mimarlığı",
+      "hero": "Organic + Immersive",
+      "interaction": "Layered Parallax"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "Akıllı ev sistemleri",
+      "hero": "Interactive + Spatial",
+      "interaction": "Hotspot Interaction"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "Lüks konut",
+      "hero": "Luxury Cinematic",
+      "interaction": "Camera Movement"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "Prefabrik yapı",
+      "hero": "Modular + Bento",
+      "interaction": "Assembly Animation"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "Dekorasyon",
+      "hero": "Collage + Editorial",
+      "interaction": "Interactive Gallery"
+    },
+    {
+      "category": "Mimarlık, inşaat ve gayrimenkul",
+      "sector": "Aydınlatma",
+      "hero": "Dark + Product",
+      "interaction": "Light Interaction"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Yapay zekâ",
+      "hero": "Generative + WebGL",
+      "interaction": "Neural Animation"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "SaaS",
+      "hero": "Bento + Product Demo",
+      "interaction": "Live Interface"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Siber güvenlik",
+      "hero": "Dark + Technical",
+      "interaction": "Network Visualization"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Robotik",
+      "hero": "3D + Industrial",
+      "interaction": "Mechanical Motion"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Bulut hizmetleri",
+      "hero": "Spatial + Abstract",
+      "interaction": "Layered Motion"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Veri analitiği",
+      "hero": "Data-Driven Hero",
+      "interaction": "Interactive Charts"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Mobil uygulama",
+      "hero": "Device Showcase",
+      "interaction": "Screen Transition"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Oyun stüdyosu",
+      "hero": "Immersive + Cinematic",
+      "interaction": "WebGL Environment"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "IoT",
+      "hero": "Connected Nodes",
+      "interaction": "Reactive Network"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Blockchain",
+      "hero": "Geometric + Spatial",
+      "interaction": "Procedural Animation"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Otomasyon",
+      "hero": "Workflow Hero",
+      "interaction": "Process Animation"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Hosting",
+      "hero": "Technical + Minimal",
+      "interaction": "Infrastructure Motion"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Geliştirici araçları",
+      "hero": "Code-Centered",
+      "interaction": "Terminal Animation"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "AR/VR",
+      "hero": "Immersive + Portal",
+      "interaction": "Spatial Interaction"
+    },
+    {
+      "category": "Teknoloji ve yazılım",
+      "sector": "Elektronik",
+      "hero": "Product Showcase",
+      "interaction": "Exploded View"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Moda markası",
+      "hero": "Editorial + Asymmetric",
+      "interaction": "Fashion Reveal"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Mücevher",
+      "hero": "Macro + Luxury",
+      "interaction": "Light Refraction"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Saat markası",
+      "hero": "Dark + Cinematic",
+      "interaction": "Mechanical Rotation"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Ayakkabı",
+      "hero": "3D Product",
+      "interaction": "Interactive Rotation"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Çanta",
+      "hero": "Minimal + Product",
+      "interaction": "Material Zoom"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Sokak modası",
+      "hero": "Brutalist + Collage",
+      "interaction": "Kinetic Typography"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Gelinlik",
+      "hero": "Cinematic + Editorial",
+      "interaction": "Fabric Motion"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Erkek giyim",
+      "hero": "Monochrome Editorial",
+      "interaction": "Mask Reveal"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Spor giyim",
+      "hero": "Dynamic + Product",
+      "interaction": "Motion Trails"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Gözlük",
+      "hero": "Split + Product",
+      "interaction": "Interactive Try-On"
+    },
+    {
+      "category": "Moda ve lüks tüketim",
+      "sector": "Deri ürünleri",
+      "hero": "Material-Centered",
+      "interaction": "Texture Reveal"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Otomobil galerisi",
+      "hero": "Cinematic + 3D",
+      "interaction": "Vehicle Rotation"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Lüks otomobil",
+      "hero": "Dark Immersive",
+      "interaction": "Light Sweep"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Motosiklet",
+      "hero": "Brutalist + Dynamic",
+      "interaction": "Speed Motion"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Araç kiralama",
+      "hero": "Split + Showcase",
+      "interaction": "Vehicle Selector"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Oto ekspertiz",
+      "hero": "Technical + Interactive",
+      "interaction": "Inspection Layers"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Oto detailing",
+      "hero": "Before & After",
+      "interaction": "Comparison Slider"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Lojistik",
+      "hero": "Map-Centered",
+      "interaction": "Route Animation"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Elektrikli araç",
+      "hero": "Futuristic + Spatial",
+      "interaction": "Energy Flow"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Bisiklet",
+      "hero": "Product + Outdoor",
+      "interaction": "Scroll Assembly"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Yat ve tekne",
+      "hero": "Fullscreen Cinematic",
+      "interaction": "Ocean Parallax"
+    },
+    {
+      "category": "Otomotiv ve ulaşım",
+      "sector": "Havacılık",
+      "hero": "Immersive + Spatial",
+      "interaction": "Flight Animation"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "Sigorta",
+      "hero": "Human-Centered + Split",
+      "interaction": "Subtle Reveal"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "Hukuk bürosu",
+      "hero": "Luxury Minimal",
+      "interaction": "Typography Reveal"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "Muhasebe",
+      "hero": "Structured + Bento",
+      "interaction": "Data Motion"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "Finans danışmanlığı",
+      "hero": "Editorial + Data",
+      "interaction": "Chart Animation"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "Bankacılık",
+      "hero": "Product + Interactive",
+      "interaction": "Interface Demo"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "Fintech",
+      "hero": "Bento + Spatial",
+      "interaction": "Transaction Flow"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "İnsan kaynakları",
+      "hero": "Human-Centered",
+      "interaction": "Portrait Reveal"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "Yönetim danışmanlığı",
+      "hero": "Swiss Typography",
+      "interaction": "Geometric Motion"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "Dış ticaret",
+      "hero": "Global + Map",
+      "interaction": "Connection Animation"
+    },
+    {
+      "category": "Finans, hukuk ve profesyonel hizmetler",
+      "sector": "Yatırım şirketi",
+      "hero": "Dark Editorial",
+      "interaction": "Data Visualization"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Otel",
+      "hero": "Fullscreen Cinematic",
+      "interaction": "Slow Parallax"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Butik otel",
+      "hero": "Editorial + Gallery",
+      "interaction": "Image Transition"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Tatil köyü",
+      "hero": "Immersive Landscape",
+      "interaction": "Layered Motion"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Seyahat acentesi",
+      "hero": "Collage + Map",
+      "interaction": "Destination Reveal"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Kamp alanı",
+      "hero": "Organic + Landscape",
+      "interaction": "Atmospheric Motion"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Bungalov",
+      "hero": "Minimal + Nature",
+      "interaction": "Cinematic Reveal"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Kayak merkezi",
+      "hero": "Dynamic + Fullscreen",
+      "interaction": "Snow Particles"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Termal otel",
+      "hero": "Organic + Cinematic",
+      "interaction": "Fluid Motion"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Glamping",
+      "hero": "Luxury + Nature",
+      "interaction": "Scroll Narrative"
+    },
+    {
+      "category": "Turizm ve konaklama",
+      "sector": "Tur rehberi",
+      "hero": "Storytelling + Map",
+      "interaction": "Route Animation"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "Fitness merkezi",
+      "hero": "Brutalist + Dynamic",
+      "interaction": "Kinetic Typography"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "Pilates stüdyosu",
+      "hero": "Minimal + Organic",
+      "interaction": "Fluid Motion"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "Yoga merkezi",
+      "hero": "Zen + Minimal",
+      "interaction": "Breathing Animation"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "Boks salonu",
+      "hero": "Dark + Cinematic",
+      "interaction": "Impact Motion"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "Futbol akademisi",
+      "hero": "Dynamic + Photography",
+      "interaction": "Speed Reveal"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "CrossFit",
+      "hero": "Industrial + Bold",
+      "interaction": "Motion Cuts"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "Dans stüdyosu",
+      "hero": "Kinetic + Cinematic",
+      "interaction": "Rhythm Motion"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "Spor kulübü",
+      "hero": "Immersive + Identity",
+      "interaction": "Emblem Animation"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "Kişisel antrenör",
+      "hero": "Portrait + Editorial",
+      "interaction": "Scroll Reveal"
+    },
+    {
+      "category": "Spor ve fitness",
+      "sector": "Outdoor sporları",
+      "hero": "Fullscreen + Adventure",
+      "interaction": "Multi-layer Parallax"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Anaokulu",
+      "hero": "Playful + Organic",
+      "interaction": "Character Animation"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Özel okul",
+      "hero": "Human-Centered + Editorial",
+      "interaction": "Image Reveal"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Üniversite",
+      "hero": "Editorial + Modular",
+      "interaction": "Scroll Narrative"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Online eğitim",
+      "hero": "Bento + Product",
+      "interaction": "Interactive Preview"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Dil kursu",
+      "hero": "Typography + Collage",
+      "interaction": "Word Animation"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Müzik okulu",
+      "hero": "Audio-Reactive",
+      "interaction": "Waveform Motion"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Sanat okulu",
+      "hero": "Experimental + Collage",
+      "interaction": "Generative Art"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Müze",
+      "hero": "Immersive + Gallery",
+      "interaction": "Virtual Exhibition"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Kütüphane",
+      "hero": "Swiss + Editorial",
+      "interaction": "Page Transition"
+    },
+    {
+      "category": "Eğitim ve kültür",
+      "sector": "Bilim merkezi",
+      "hero": "Interactive + 3D",
+      "interaction": "Exploratory Motion"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Web tasarım ajansı",
+      "hero": "Experimental + WebGL",
+      "interaction": "Morphing"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Reklam ajansı",
+      "hero": "Brutalist + Kinetic",
+      "interaction": "Typography Motion"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Marka ajansı",
+      "hero": "Identity-Centered",
+      "interaction": "Logo Transformation"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Fotoğrafçı",
+      "hero": "Fullscreen Gallery",
+      "interaction": "Image Transition"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Video prodüksiyon",
+      "hero": "Cinematic Showreel",
+      "interaction": "Scroll Scrubbing"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Grafik tasarımcı",
+      "hero": "Collage + Editorial",
+      "interaction": "Cursor Interaction"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "3D tasarım stüdyosu",
+      "hero": "Spatial + WebGL",
+      "interaction": "Interactive Objects"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Animasyon stüdyosu",
+      "hero": "Character-Centered",
+      "interaction": "Motion Sequence"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Sanatçı portfolyosu",
+      "hero": "Experimental + Gallery",
+      "interaction": "Generative Motion"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Müzik prodüksiyon",
+      "hero": "Dark + Audio-Reactive",
+      "interaction": "Audio Visualization"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Kreatif direktör",
+      "hero": "Typography + Asymmetric",
+      "interaction": "Kinetic Composition"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "UX/UI stüdyosu",
+      "hero": "Modular + Interactive",
+      "interaction": "Interface Morphing"
+    },
+    {
+      "category": "Kreatif endüstriler",
+      "sector": "Etkinlik ajansı",
+      "hero": "Immersive + Cinematic",
+      "interaction": "Scene Transition"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Makine üretimi",
+      "hero": "Industrial + 3D",
+      "interaction": "Mechanical Assembly"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Metal sanayi",
+      "hero": "Material + Macro",
+      "interaction": "Metallic Light Sweep"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Savunma sanayi",
+      "hero": "Technical + Cinematic",
+      "interaction": "Structural Visualization"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Tekstil üretimi",
+      "hero": "Material + Editorial",
+      "interaction": "Fabric Simulation"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Ambalaj üretimi",
+      "hero": "Product + Modular",
+      "interaction": "Packaging Assembly"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Plastik üretimi",
+      "hero": "Technical + Product",
+      "interaction": "Material Morphing"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Enerji şirketi",
+      "hero": "Spatial + Landscape",
+      "interaction": "Energy Flow"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Güneş enerjisi",
+      "hero": "Landscape + Technical",
+      "interaction": "Light Path Animation"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Tarım makineleri",
+      "hero": "Industrial + Cinematic",
+      "interaction": "Product Demonstration"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Tarım ve hayvancılık",
+      "hero": "Organic + Landscape",
+      "interaction": "Seasonal Transition"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Kimya sanayi",
+      "hero": "Molecular + Abstract",
+      "interaction": "Particle Simulation"
+    },
+    {
+      "category": "Sanayi ve üretim",
+      "sector": "Su teknolojileri",
+      "hero": "Fluid + WebGL",
+      "interaction": "Liquid Simulation"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "E-ticaret",
+      "hero": "Product + Modular",
+      "interaction": "Interactive Showcase"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Çiçekçi",
+      "hero": "Organic + Editorial",
+      "interaction": "Bloom Animation"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Evcil hayvan mağazası",
+      "hero": "Playful + Photography",
+      "interaction": "Character Motion"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Oyuncak mağazası",
+      "hero": "Playful + 3D",
+      "interaction": "Physics-Based Motion"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Kitapçı",
+      "hero": "Editorial + Collage",
+      "interaction": "Page Flip"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Antika mağazası",
+      "hero": "Vintage + Editorial",
+      "interaction": "Gallery Reveal"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Temizlik şirketi",
+      "hero": "Minimal + Before & After",
+      "interaction": "Comparison Slider"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Düğün organizasyonu",
+      "hero": "Romantic + Cinematic",
+      "interaction": "Soft Reveal"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Güvenlik sistemleri",
+      "hero": "Technical + Spatial",
+      "interaction": "Detection Visualization"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Teknik servis",
+      "hero": "Split + Interactive",
+      "interaction": "Exploded View"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Matbaa",
+      "hero": "Colorful + Typography",
+      "interaction": "Print Animation"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Seramik atölyesi",
+      "hero": "Organic + Material",
+      "interaction": "Clay Morphing"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "El sanatları",
+      "hero": "Artisan + Macro",
+      "interaction": "Process Storytelling"
+    },
+    {
+      "category": "Perakende ve diğer hizmetler",
+      "sector": "Organizasyon firması",
+      "hero": "Fullscreen + Dynamic",
+      "interaction": "Scene Transition"
+    }
+  ]
+}

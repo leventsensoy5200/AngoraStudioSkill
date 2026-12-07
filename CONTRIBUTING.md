@@ -1,0 +1,3 @@
+# Contributing
+
+Submit a focused change with a rationale, the affected behavior, and actual test results. For design suggestions explain the sector, visitor task, prerequisites and an accessible fallback. Do not claim that a catalog label is an implemented effect. Keep private customer data, credentials, proprietary assets and unauthorized third-party code out of the repository. By contributing, confirm that you may provide the contribution under Apache-2.0. Use the Python unit tests for catalog changes; inspect real browser states for HTML changes. Do not claim independent aesthetic or compliance acceptance without evidence.

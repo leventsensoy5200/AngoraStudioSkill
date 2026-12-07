@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AngoraStudio Community / motion specimen</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#22251f;background:#f6f4ee;line-height:1.6}*{box-sizing:border-box}body{margin:0}main{max-width:76rem;margin:auto;padding:clamp(1rem,5vw,5rem)}header{display:flex;justify-content:space-between;gap:1rem;align-items:center;border-bottom:1px solid;padding-bottom:1rem;flex-wrap:wrap}h1{font-size:clamp(2.5rem,7vw,6.5rem);line-height:1;letter-spacing:-.06em;max-width:12ch;margin:3rem 0 1.5rem}p{max-width:60ch}a{color:inherit}.lead{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end}.figure{background:#c9dc8c;color:#25331c;min-height:220px;padding:2rem;display:grid;align-content:end;font-size:clamp(2rem,6vw,5rem);line-height:1.1;font-weight:700;overflow-wrap:anywhere}.controls{margin:3rem 0;border-top:1px solid}details{border-bottom:1px solid;padding:1rem 0}summary{cursor:pointer;font-weight:650}button{font:inherit;padding:.65rem 1rem;background:#26351c;color:white;border:0;cursor:pointer}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #a33515;outline-offset:4px}footer{margin-top:3rem;font-size:.9rem}.note{font-size:.9rem} @media(max-width:650px){.lead{grid-template-columns:1fr}.figure{min-height:180px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style></head>
+<body><main><header><strong>ANGORASTUDIO / COMMUNITY</strong><span>Motion specimen 01</span></header><section class="lead"><div><h1>Form follows intent.</h1><p>A small, standalone example: reveal a graphic without making its content dependent on motion.</p><button id="replay" hidden>Replay reveal</button></div><div class="figure" id="graphic">3 / 6 / 9</div></section><section class="controls" aria-label="Design principles"><details open><summary>Identity — 3</summary><p>Choose the subject, function and intended emotion.</p></details><details><summary>Formation — 6</summary><p>Explore geometry, type, material, space, motion and interaction.</p></details><details><summary>Maturation — 9</summary><p>Review nine design quality areas against the actual artifact.</p></details></section><footer>Original implementation specimen. No external assets, backend or award claim.</footer></main>
+<script>
+(() => {
+  const button = document.getElementById('replay');
+  const graphic = document.getElementById('graphic');
+  if (typeof graphic.animate !== 'function' || typeof matchMedia !== 'function') return;
+  const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  let animation;
+  const replay = () => {
+    if (animation) animation.cancel();
+    if (preference.matches) return;
+    animation = graphic.animate([{clipPath:'inset(0 100% 0 0)',opacity:.3},{clipPath:'inset(0 0 0 0)',opacity:1}],{duration:550,easing:'cubic-bezier(.2,.7,.25,1)'});
+  };
+  const syncPreference = () => {
+    if (preference.matches && animation) animation.cancel();
+    button.hidden = preference.matches;
+  };
+  syncPreference();
+  button.addEventListener('click', replay);
+  preference.addEventListener?.('change', syncPreference);
+})();
+</script></body></html>

@@ -1,0 +1,111 @@
+{
+  "scope": "Local Chromium HTML-content load, offline, 1440/390, normal/reduced, keyboard and no-JS fallback. File URL launch BLOCKED by environment policy. Not full WCAG or device acceptance.",
+  "checks": [
+    {
+      "check": "1440/no-preference content",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/no-preference no overflow",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/no-preference keyboard disclosure",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/no-preference actual animation",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/no-preference visible end",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/no-preference live preference",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/no-preference no errors/network",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/reduce content",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/reduce no overflow",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/reduce keyboard disclosure",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/reduce reduced motion",
+      "status": "PASS"
+    },
+    {
+      "check": "1440/reduce no errors/network",
+      "status": "PASS"
+    },
+    {
+      "check": "390/no-preference content",
+      "status": "PASS"
+    },
+    {
+      "check": "390/no-preference no overflow",
+      "status": "PASS"
+    },
+    {
+      "check": "390/no-preference keyboard disclosure",
+      "status": "PASS"
+    },
+    {
+      "check": "390/no-preference actual animation",
+      "status": "PASS"
+    },
+    {
+      "check": "390/no-preference visible end",
+      "status": "PASS"
+    },
+    {
+      "check": "390/no-preference live preference",
+      "status": "PASS"
+    },
+    {
+      "check": "390/no-preference no errors/network",
+      "status": "PASS"
+    },
+    {
+      "check": "390/reduce content",
+      "status": "PASS"
+    },
+    {
+      "check": "390/reduce no overflow",
+      "status": "PASS"
+    },
+    {
+      "check": "390/reduce keyboard disclosure",
+      "status": "PASS"
+    },
+    {
+      "check": "390/reduce reduced motion",
+      "status": "PASS"
+    },
+    {
+      "check": "390/reduce no errors/network",
+      "status": "PASS"
+    },
+    {
+      "check": "No JS content",
+      "status": "PASS"
+    },
+    {
+      "check": "No JS disclosure",
+      "status": "PASS"
+    }
+  ],
+  "passed": 26,
+  "failed": 0
+}
